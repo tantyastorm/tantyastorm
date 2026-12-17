@@ -289,6 +289,8 @@ export const ru: Translation = {
     remote: "Удаленное сотрудничество",
   },
   contactLinks: {
+    directContact: "Связаться напрямую",
+    professionalProfiles: "Профессиональные профили",
     email: "Email",
     phone: "Телефон",
     telegram: "Telegram",
