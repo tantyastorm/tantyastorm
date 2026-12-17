@@ -292,6 +292,7 @@ export const ru: Translation = {
     email: "Email",
     phone: "Телефон",
     telegram: "Telegram",
+    whatsapp: "WhatsApp",
     ariaPhone: (name, phone) => `Позвонить ${name} по номеру ${phone}`,
     github: "GitHub",
     upwork: "Upwork",

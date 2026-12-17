@@ -243,6 +243,7 @@ export type Translation = {
     email: string;
     phone: string;
     telegram: string;
+    whatsapp: string;
     ariaPhone: (name: string, phone: string) => string;
     github: string;
     upwork: string;
