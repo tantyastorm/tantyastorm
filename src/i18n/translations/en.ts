@@ -349,6 +349,8 @@ export const en: Translation = {
     remote: "Remote collaboration",
   },
   contactLinks: {
+    directContact: "Contact directly",
+    professionalProfiles: "Professional profiles",
     email: "Email",
     phone: "Phone",
     telegram: "Telegram",
