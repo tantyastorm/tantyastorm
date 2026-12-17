@@ -46,7 +46,7 @@ export const externalUrls = {
 };
 
 export const publicContact = {
-  email: env.VITE_PUBLIC_EMAIL || "tatiana.furtuna29@gmail.com",
+  email: env.VITE_PUBLIC_EMAIL || "hello@tantyastorm.dev",
 };
 
 export const projectUrls = {
