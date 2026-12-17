@@ -40,7 +40,7 @@ export const externalUrls = {
     optionalUrl(env.VITE_UPWORK_URL) ??
     "https://www.upwork.com/freelancers/~01d00e59c6273dc9cf?mp_source=share",
   fiverr: optionalUrl(env.VITE_FIVERR_URL),
-  calendly: optionalUrl(env.VITE_CALENDLY_URL),
+  calendly: optionalUrl(env.VITE_CALENDLY_URL) ?? "https://calendly.com/hello-tantyastorm/30min",
   portfolio: optionalUrl(env.VITE_PORTFOLIO_URL) ?? "https://tantyastorm.dev/",
   contactFormEndpoint: optionalUrl(env.VITE_CONTACT_FORM_ENDPOINT),
 };

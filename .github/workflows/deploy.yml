@@ -35,7 +35,6 @@ jobs:
 
       - name: Build
         env:
-          VITE_CALENDLY_URL: ${{ vars.VITE_CALENDLY_URL }}
           VITE_CONTACT_FORM_ENDPOINT: ${{ vars.VITE_CONTACT_FORM_ENDPOINT }}
         run: npm run build
 
