@@ -60,6 +60,9 @@ export function Footer() {
           <a className="footer-link" href={`tel:${profile.phone}`} aria-label={t.contactLinks.ariaPhone(profile.name, profile.phoneDisplay)}>
             {t.contactLinks.phone}
           </a>
+          <a className="footer-link footer-link--external" href={profile.whatsappUrl} target="_blank" rel="noopener noreferrer" aria-label={t.contactLinks.ariaProfile(profile.name, "WhatsApp")}>
+            {t.contactLinks.whatsapp}
+          </a>
           <a className="footer-link footer-link--external" href={profile.telegramUrl} target="_blank" rel="noopener noreferrer" aria-label={t.contactLinks.ariaProfile(profile.name, "Telegram")}>
             {t.contactLinks.telegram}
           </a>
