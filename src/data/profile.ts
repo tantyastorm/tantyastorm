@@ -9,6 +9,7 @@ export const profile = {
   phoneDisplay: publicContact.phoneDisplay,
   telegramUsername: publicContact.telegramUsername,
   telegramUrl: `https://t.me/${publicContact.telegramUsername}`,
+  whatsappUrl: `https://wa.me/${publicContact.phone.replace("+", "")}`,
   githubUrl: externalUrls.github,
   upworkUrl: externalUrls.upwork,
   linkedinUrl: externalUrls.linkedin,
@@ -32,6 +33,14 @@ export const contactLinks = [
     href: `tel:${profile.phone}`,
     ariaLabel: `Call ${profile.name} at ${profile.phoneDisplay}`,
     isExternal: false,
+  },
+  {
+    label: "WhatsApp",
+    detail: profile.phoneDisplay,
+    icon: "WA",
+    href: profile.whatsappUrl,
+    ariaLabel: `${profile.name} on WhatsApp`,
+    isExternal: true,
   },
   {
     label: "Telegram",
