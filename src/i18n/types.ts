@@ -240,6 +240,8 @@ export type Translation = {
     remote: string;
   };
   contactLinks: {
+    directContact: string;
+    professionalProfiles: string;
     email: string;
     phone: string;
     telegram: string;

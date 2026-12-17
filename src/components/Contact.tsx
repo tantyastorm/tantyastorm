@@ -4,6 +4,8 @@ import { useI18n } from "../i18n";
 import { ContactForm } from "./ContactForm";
 import { ExternalLink } from "./ExternalLink";
 
+const directContactLabels = new Set(["Email", "Phone", "WhatsApp", "Telegram"]);
+
 export function Contact() {
   const { t } = useI18n();
   const labels: Record<string, string> = {
@@ -16,6 +18,43 @@ export function Contact() {
     LinkedIn: t.contactLinks.linkedin,
     Fiverr: t.contactLinks.fiverr,
   };
+
+  const directLinks = contactLinks.filter((link) =>
+    directContactLabels.has(link.label),
+  );
+  const professionalLinks = contactLinks.filter(
+    (link) => !directContactLabels.has(link.label),
+  );
+
+  const renderContactLink = (link: (typeof contactLinks)[number]) => (
+    <a
+      className="contact-link"
+      key={link.label}
+      href={link.href}
+      target={link.isExternal ? "_blank" : undefined}
+      rel={link.isExternal ? "noopener noreferrer" : undefined}
+      aria-label={
+        link.label === "Email"
+          ? t.contactLinks.ariaEmail(profile.name, link.detail)
+          : link.label === "Phone"
+            ? t.contactLinks.ariaPhone(profile.name, link.detail)
+            : t.contactLinks.ariaProfile(profile.name, link.label)
+      }
+    >
+      <span className="contact-link__icon" aria-hidden="true">
+        {link.icon}
+      </span>
+      <span>
+        <strong>{labels[link.label] ?? link.label}</strong>
+        <small>
+          {link.detail === "Freelancer Profile"
+            ? t.contactLinks.freelancerProfile
+            : link.detail}
+        </small>
+      </span>
+    </a>
+  );
+
   return (
     <section
       className="section contact-section"
@@ -39,39 +78,35 @@ export function Contact() {
               </ExternalLink>
             </div>
           </div>
+
           <div className="contact-stack">
-            <div className="contact-links" aria-label={t.contact.linksLabel}>
-              {contactLinks.map((link) => (
-                <a
-                  className="contact-link"
-                  key={link.label}
-                  href={link.href}
-                  target={link.isExternal ? "_blank" : undefined}
-                  rel={link.isExternal ? "noopener noreferrer" : undefined}
-                  aria-label={
-                    link.label === "Email"
-                      ? t.contactLinks.ariaEmail(profile.name, link.detail)
-                      : link.label === "Phone"
-                        ? t.contactLinks.ariaPhone(profile.name, link.detail)
-                        : t.contactLinks.ariaProfile(profile.name, link.label)
-                  }
-                >
-                  <span className="contact-link__icon" aria-hidden="true">
-                    {link.icon}
-                  </span>
-                  <span>
-                    <strong>
-                      {labels[link.label] ?? link.label}
-                    </strong>
-                    <small>
-                      {link.detail === "Freelancer Profile"
-                        ? t.contactLinks.freelancerProfile
-                        : link.detail}
-                    </small>
-                  </span>
-                </a>
-              ))}
+            <div
+              className="contact-link-group"
+              aria-labelledby="direct-contact-title"
+            >
+              <p className="contact-link-group__label" id="direct-contact-title">
+                {t.contactLinks.directContact}
+              </p>
+              <div className="contact-links contact-links--direct">
+                {directLinks.map(renderContactLink)}
+              </div>
             </div>
+
+            <div
+              className="contact-link-group"
+              aria-labelledby="professional-profiles-title"
+            >
+              <p
+                className="contact-link-group__label"
+                id="professional-profiles-title"
+              >
+                {t.contactLinks.professionalProfiles}
+              </p>
+              <div className="contact-links contact-links--profiles">
+                {professionalLinks.map(renderContactLink)}
+              </div>
+            </div>
+
             <ContactForm />
           </div>
         </div>

@@ -304,6 +304,8 @@ export const ro: Translation = {
     remote: "Colaborare remote",
   },
   contactLinks: {
+    directContact: "Contact direct",
+    professionalProfiles: "Profiluri profesionale",
     email: "Email",
     phone: "Telefon",
     telegram: "Telegram",
