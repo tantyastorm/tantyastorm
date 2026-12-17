@@ -63,50 +63,53 @@ export function Contact() {
     >
       <div className="container">
         <div className="contact-panel reveal">
-          <div>
-            <p className="eyebrow">{t.contact.eyebrow}</p>
-            <h2 id="contact-title">{t.contact.title}</h2>
-            <p>{t.contact.description}</p>
+          <div className="contact-intro">
+            <div className="contact-intro__copy">
+              <p className="eyebrow">{t.contact.eyebrow}</p>
+              <h2 id="contact-title">{t.contact.title}</h2>
+              <p className="contact-intro__description">{t.contact.description}</p>
+            </div>
             <div className="contact-actions">
               <ExternalLink
-                className="button button--secondary"
+                className="button button--primary contact-booking"
                 href={externalUrls.calendly}
                 ariaLabel={t.contact.calendlyLabel}
               >
-                <span aria-hidden="true">CAL</span>
                 {t.common.bookCall}
+                <span className="contact-booking__arrow" aria-hidden="true">↗</span>
               </ExternalLink>
             </div>
           </div>
 
-          <div className="contact-stack">
-            <div
-              className="contact-link-group"
-              aria-labelledby="direct-contact-title"
-            >
-              <p className="contact-link-group__label" id="direct-contact-title">
-                {t.contactLinks.directContact}
-              </p>
-              <div className="contact-links contact-links--direct">
-                {directLinks.map(renderContactLink)}
-              </div>
-            </div>
-
-            <div
-              className="contact-link-group"
-              aria-labelledby="professional-profiles-title"
-            >
-              <p
-                className="contact-link-group__label"
-                id="professional-profiles-title"
+          <div className="contact-body">
+            <div className="contact-stack">
+              <div
+                className="contact-link-group"
+                aria-labelledby="direct-contact-title"
               >
-                {t.contactLinks.professionalProfiles}
-              </p>
-              <div className="contact-links contact-links--profiles">
-                {professionalLinks.map(renderContactLink)}
+                <p className="contact-link-group__label" id="direct-contact-title">
+                  {t.contactLinks.directContact}
+                </p>
+                <div className="contact-links contact-links--direct">
+                  {directLinks.map(renderContactLink)}
+                </div>
+              </div>
+
+              <div
+                className="contact-link-group"
+                aria-labelledby="professional-profiles-title"
+              >
+                <p
+                  className="contact-link-group__label"
+                  id="professional-profiles-title"
+                >
+                  {t.contactLinks.professionalProfiles}
+                </p>
+                <div className="contact-links contact-links--profiles">
+                  {professionalLinks.map(renderContactLink)}
+                </div>
               </div>
             </div>
-
             <ContactForm />
           </div>
         </div>

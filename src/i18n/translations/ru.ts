@@ -201,9 +201,9 @@ export const ru: Translation = {
   },
   contact: {
     eyebrow: "Контакт",
-    title: "Есть workflow, который уже не должен быть ручным?",
+    title: "Обсудим ваш проект.",
     description:
-      "Создаю практичные Python-инструменты для автоматизации, извлечения данных, обработки файлов, desktop-процессов и backend-интеграций.",
+      "Нужен сайт, редизайн лендинга или программа, которая экономит время? Расскажите, чего хотите достичь.",
     calendlyLabel: "Назначить звонок в Calendly",
     linksLabel: "Контактные ссылки",
     form: {
@@ -216,6 +216,8 @@ export const ru: Translation = {
       selectProjectType: "Выберите тип проекта",
       selectBudget: "Выберите диапазон",
       projectTypes: [
+        "Сайт или лендинг",
+        "Редизайн сайта",
         "Python-автоматизация",
         "Web scraping",
         "Desktop-приложение",

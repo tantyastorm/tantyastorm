@@ -205,9 +205,9 @@ export const ro: Translation = {
   },
   contact: {
     eyebrow: "Contact",
-    title: "Ai un workflow care nu ar trebui să fie încă manual?",
+    title: "Hai să discutăm despre proiectul tău.",
     description:
-      "Construiesc tool-uri Python practice pentru automatizare, extracție de date, procesare fișiere, fluxuri desktop și integrări backend.",
+      "Ai nevoie de un site web, de un redesign al paginii de prezentare sau de un software care economisește timp? Spune-mi ce vrei să realizezi.",
     calendlyLabel: "Programează un apel pe Calendly",
     linksLabel: "Linkuri de contact",
     form: {
@@ -220,6 +220,8 @@ export const ro: Translation = {
       selectProjectType: "Selectează tipul proiectului",
       selectBudget: "Selectează intervalul",
       projectTypes: [
+        "Site web sau landing page",
+        "Redesign site web",
         "Automatizare Python",
         "Web scraping",
         "Aplicație desktop",
