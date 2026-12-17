@@ -10,6 +10,7 @@ export function Contact() {
     Email: t.contactLinks.email,
     Phone: t.contactLinks.phone,
     Telegram: t.contactLinks.telegram,
+    WhatsApp: t.contactLinks.whatsapp,
     GitHub: t.contactLinks.github,
     Upwork: t.contactLinks.upwork,
     LinkedIn: t.contactLinks.linkedin,
