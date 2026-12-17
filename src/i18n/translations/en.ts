@@ -246,9 +246,9 @@ export const en: Translation = {
   },
   contact: {
     eyebrow: "Contact",
-    title: "Have a workflow that should not still be manual?",
+    title: "Let’s talk about your project.",
     description:
-      "I build practical Python tools for automation, data extraction, file processing, desktop workflows, and backend integration.",
+      "Need a website, a landing page redesign, or software that saves time? Tell me what you want to achieve.",
     calendlyLabel: "Book a call on Calendly",
     linksLabel: "Contact links",
     form: {
@@ -261,6 +261,8 @@ export const en: Translation = {
       selectProjectType: "Select a project type",
       selectBudget: "Select a range",
       projectTypes: [
+        "Website or landing page",
+        "Website redesign",
         "Python automation",
         "Web scraping",
         "Desktop application",
