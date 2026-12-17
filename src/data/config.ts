@@ -47,6 +47,9 @@ export const externalUrls = {
 
 export const publicContact = {
   email: env.VITE_PUBLIC_EMAIL || "hello@tantyastorm.dev",
+  phone: "+37369325838",
+  phoneDisplay: "+373 69 325 838",
+  telegramUsername: "tantyastorm",
 };
 
 export const projectUrls = {

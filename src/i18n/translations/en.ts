@@ -350,6 +350,9 @@ export const en: Translation = {
   },
   contactLinks: {
     email: "Email",
+    phone: "Phone",
+    telegram: "Telegram",
+    ariaPhone: (name, phone) => `Call ${name} at ${phone}`,
     github: "GitHub",
     upwork: "Upwork",
     linkedin: "LinkedIn",

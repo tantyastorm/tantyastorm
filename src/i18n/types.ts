@@ -241,6 +241,9 @@ export type Translation = {
   };
   contactLinks: {
     email: string;
+    phone: string;
+    telegram: string;
+    ariaPhone: (name: string, phone: string) => string;
     github: string;
     upwork: string;
     linkedin: string;

@@ -290,6 +290,9 @@ export const ru: Translation = {
   },
   contactLinks: {
     email: "Email",
+    phone: "Телефон",
+    telegram: "Telegram",
+    ariaPhone: (name, phone) => `Позвонить ${name} по номеру ${phone}`,
     github: "GitHub",
     upwork: "Upwork",
     linkedin: "LinkedIn",
