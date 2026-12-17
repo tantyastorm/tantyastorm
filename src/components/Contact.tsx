@@ -6,6 +6,15 @@ import { ExternalLink } from "./ExternalLink";
 
 export function Contact() {
   const { t } = useI18n();
+  const labels: Record<string, string> = {
+    Email: t.contactLinks.email,
+    Phone: t.contactLinks.phone,
+    Telegram: t.contactLinks.telegram,
+    GitHub: t.contactLinks.github,
+    Upwork: t.contactLinks.upwork,
+    LinkedIn: t.contactLinks.linkedin,
+    Fiverr: t.contactLinks.fiverr,
+  };
   return (
     <section
       className="section contact-section"
@@ -41,7 +50,9 @@ export function Contact() {
                   aria-label={
                     link.label === "Email"
                       ? t.contactLinks.ariaEmail(profile.name, link.detail)
-                      : t.contactLinks.ariaProfile(profile.name, link.label)
+                      : link.label === "Phone"
+                        ? t.contactLinks.ariaPhone(profile.name, link.detail)
+                        : t.contactLinks.ariaProfile(profile.name, link.label)
                   }
                 >
                   <span className="contact-link__icon" aria-hidden="true">
@@ -49,15 +60,7 @@ export function Contact() {
                   </span>
                   <span>
                     <strong>
-                      {link.label === "Email"
-                        ? t.contactLinks.email
-                        : link.label === "GitHub"
-                          ? t.contactLinks.github
-                          : link.label === "Upwork"
-                            ? t.contactLinks.upwork
-                            : link.label === "LinkedIn"
-                              ? t.contactLinks.linkedin
-                              : t.contactLinks.fiverr}
+                      {labels[link.label] ?? link.label}
                     </strong>
                     <small>
                       {link.detail === "Freelancer Profile"
