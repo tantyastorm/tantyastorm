@@ -305,6 +305,9 @@ export const ro: Translation = {
   },
   contactLinks: {
     email: "Email",
+    phone: "Telefon",
+    telegram: "Telegram",
+    ariaPhone: (name, phone) => `Sună ${name} la ${phone}`,
     github: "GitHub",
     upwork: "Upwork",
     linkedin: "LinkedIn",
